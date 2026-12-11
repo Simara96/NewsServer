@@ -11,7 +11,8 @@ dnevnih poklona i tokom redovnih nedeljnih promocija.
 - Koristi postojeći `GAMING_DISCORD_WEBHOOK_URL` repository secret.
 - Za poseban kanal dodaj `EPIC_DISCORD_WEBHOOK_URL` u
   **Settings → Secrets and variables → Actions**; on ima prednost.
-- Region je `RS`, podesiv preko `EPIC_COUNTRY` u workflow-u.
+- Bot čita Epic-ovu podrazumevanu listu promocija bez filtera za zemlju.
+  Ponuda koju vidi konkretan nalog može da zavisi od regiona.
 - Ručno pokretanje: **Actions → Epic Games Giveaways → Run workflow**.
 - Prvo pokretanje objavljuje trenutno aktivne poklone; buduće i istekle
   promocije, kao i trajno free-to-play igre, ne objavljuje.

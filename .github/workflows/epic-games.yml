@@ -40,7 +40,6 @@ jobs:
         env:
           EPIC_DISCORD_WEBHOOK_URL: ${{ secrets.EPIC_DISCORD_WEBHOOK_URL }}
           GAMING_DISCORD_WEBHOOK_URL: ${{ secrets.GAMING_DISCORD_WEBHOOK_URL }}
-          EPIC_COUNTRY: RS
       - name: Save successful deliveries
         if: ${{ always() }}
         shell: bash

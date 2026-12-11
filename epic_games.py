@@ -6,7 +6,7 @@ import os
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.error import HTTPError
-from urllib.parse import urlencode, quote
+from urllib.parse import quote
 from urllib.request import Request, urlopen
 
 
@@ -86,10 +86,7 @@ def main():
     sent = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
     if not isinstance(sent, dict):
         raise ValueError("Invalid Epic state file")
-    country = os.environ.get("EPIC_COUNTRY", "RS")
-    data = request_json(API + "?" + urlencode({
-        "locale": "en-US", "country": country, "allowCountries": country,
-    }))
+    data = request_json(API + "?locale=en-US")
     count = 0
     for key, game, end in active_giveaways(data, datetime.now(timezone.utc)):
         if key in sent:
