@@ -3,8 +3,9 @@ A simple script to run news to my discord server
 
 ## Epic Games pokloni
 
-Workflow `Epic Games Giveaways` proverava aktivne besplatne promocije svakih
-30 minuta (GitHub može da odloži zakazana pokretanja). Radi i tokom prazničnih
+Workflow `Epic Games Giveaways` proverava aktivne besplatne promocije jednom
+dnevno u 23:00 po zimskom vremenu u Srbiji (22:00 UTC; leti je to 00:00).
+GitHub može da odloži zakazana pokretanja. Radi i tokom prazničnih
 dnevnih poklona i tokom redovnih nedeljnih promocija.
 
 - Koristi postojeći `GAMING_DISCORD_WEBHOOK_URL` repository secret.
