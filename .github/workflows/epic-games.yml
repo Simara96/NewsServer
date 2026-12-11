@@ -2,8 +2,8 @@ name: Epic Games Giveaways
 
 on:
   schedule:
-    # 23:00 in Serbia during winter (UTC+1).
-    - cron: '0 22 * * *'
+    - cron: '0 18 * * 4'
+      timezone: 'Europe/Belgrade'
   workflow_dispatch:
 
 permissions:
