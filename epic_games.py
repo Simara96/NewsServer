@@ -34,8 +34,9 @@ def parse_date(value):
 
 def active_giveaways(data, now):
     for game in data["data"]["Catalog"]["searchStore"]["elements"]:
-        price = game.get("price", {}).get("totalPrice", {})
-        if price.get("discountPrice") != 0 or price.get("originalPrice", 0) <= 0:
+        price = (game.get("price") or {}).get("totalPrice") or {}
+        # Some giveaways have a separate catalog offer with a zero list price.
+        if price.get("discountPrice") != 0:
             continue
         promotions = game.get("promotions") or {}
         for group in promotions.get("promotionalOffers", []):
